@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 431c7fbee52242e9b4e45547d193dbea, type: 3}
+  m_Name: Sample_DodgeConfig
+  m_EditorClassIdentifier: StateTimeline.Runtime::StateTimeline.Runtime.Config.StateWindowConfig
+  clip: {fileID: 7400000, guid: 092d6944accd05b4a845ae04f3996f29, type: 2}
+  autoSyncFromClip: 1
+  totalFrame: 40
+  frameRate: 30
+  windows:
+  - enabled: 1
+    name: Invincible
+    actionType: 2
+    range:
+      startFrame: 3
+      endFrame: 10
+  - enabled: 1
+    name: Cancelable
+    actionType: 3
+    range:
+      startFrame: 20
+      endFrame: 39

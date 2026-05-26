@@ -1,0 +1,23 @@
+{
+  "name": "com.statetimeline.core",
+  "displayName": "StateTimeline",
+  "version": "0.1.0",
+  "unity": "2021.3",
+  "description": "Frame-based timeline windows for deterministic gameplay logic in state-driven character systems.",
+  "keywords": [
+    "state machine",
+    "timeline",
+    "frame window",
+    "gameplay"
+  ],
+  "author": {
+    "name": "StateTimeline"
+  },
+  "samples": [
+    {
+      "displayName": "Basic",
+      "description": "Minimal playable sample showing Idle/Move/Attack/Dodge states and timeline windows.",
+      "path": "Samples~/Basic"
+    }
+  ]
+}

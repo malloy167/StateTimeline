@@ -1,0 +1,18 @@
+{
+  "name": "StateTimeline.Editor",
+  "rootNamespace": "StateTimeline.Editor",
+  "references": [
+    "StateTimeline.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
